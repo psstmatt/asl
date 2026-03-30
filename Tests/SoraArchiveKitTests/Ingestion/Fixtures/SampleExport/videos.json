@@ -1,0 +1,18 @@
+[
+  {
+    "id": "video_001",
+    "title": "Sunset timelapse",
+    "prompt": "Anonymized prompt text",
+    "asset": {
+      "id": "asset_vid_001",
+      "filename": "video-001.mp4",
+      "relativePath": "media/video-001.mp4",
+      "mimeType": "video/mp4",
+      "byteSize": 42,
+      "createdAt": "2025-11-01T12:00:00Z",
+      "updatedAt": "2025-11-01T12:00:01Z"
+    },
+    "createdAt": "2025-11-01T12:00:00Z",
+    "updatedAt": "2025-11-01T12:00:01Z"
+  }
+]
