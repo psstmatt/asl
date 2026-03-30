@@ -1,0 +1,9 @@
+[
+  {
+    "id": "like_001",
+    "targetID": "video_001",
+    "targetType": "video",
+    "createdAt": "2025-11-03T14:00:00Z",
+    "updatedAt": "2025-11-03T14:00:00Z"
+  }
+]
